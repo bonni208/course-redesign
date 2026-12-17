@@ -69,6 +69,23 @@ Photo by [Christopher Burns](https://unsplash.com/@christopher__burns?utm_conten
 
 Photo by [Markus Winkler](https://unsplash.com/@markuswinkler?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash) on [Unsplash](https://unsplash.com/photos/black-and-white-typewriter-on-green-textile-LNzuOK1GxRU?utm_content=creditCopyText&utm_medium=referral&utm_source=unsplash)
 
+## Adventures in Artificial Intelligence 
+
+I came across this tool called EduWeaver, which uses AI prompts to help you surface and organize your content. It lets you copy a notebook to your Google drive to then customize with variables relating to a course you want to create. Well, I couldn't quite get it to work, nor was it any help in surfacing videos to support students in learning about Mike Caulfield's SIFT model. Instead of sharing a video related to that, it offered this as the only one for the section about SIFT: 
+
+!?[Rock & Roll High School](https://youtu.be/J4P4ln781D0?si=rJOXfABZ-qG0VGtP)
+
+It's so weird when stuff like this happens. Especially on something like this, when a simple YouTube search of Mike Caulfield's name brings up many videos clearly related to his SIFT framework. 
+
+### ChatGPT
+
+- Basics
+- Prompting
+- APIs
+- The future
+
+
+
 ## Resources
 
 [Mind Over Monsters: Supporting Youth Mental Health with Compassionate Challenge, by Sarah Rose Cavanagh](https://www.penguinrandomhouse.com/books/710950/mind-over-monsters-by-sarah-rose-cavanagh/) (book)
@@ -83,5 +100,31 @@ Photo by [Markus Winkler](https://unsplash.com/@markuswinkler?utm_content=credit
 
 [ChatGPT 4.0](https://openai.com/gpt-4) - Artificial intelligence large language model (LLM) from OpenAI
 
+[Eduweaver](https://github.com/aneesha/eduweaver) - Uses ChatGPT to create a course that renders in liascript (I couldn't get this to work, or interpret the error messages)
 
 
+
+## Notes
+
+
+
+[Adding:](https://liascript.github.io/course/?https://raw.githubusercontent.com/liaScript/docs/master/README.md#98) 
+
+1. Animations
+2. Comments via Text-to-Speech
+3. and Playback functions
+
+
+
+    --{{1}}--
+Spoken comments.
+
+     {{1-2}}
+Blocks that appear at animation
+step 1 and disappear on step 2.
+
+     {{|>}}
+To be read aloud when user clicks
+the on the play button...
+
+Animations are only visible and comments are read out aloud in "Presentation" or in "Slides" mode. If you set the mode to "Textbook", then all animations and comments will be displayed on one slide, where you have placed them within the document. Within the other two modes, they are revealed step by step on every click.
